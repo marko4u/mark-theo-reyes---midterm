@@ -1,0 +1,2 @@
+2025-001: {'name': 'audrey', 'grade': 'A', 'major': 'CS'}
+2025-002: {'name': 'theo', 'grade': 'B', 'major': 'IT'}
